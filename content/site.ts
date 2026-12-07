@@ -82,13 +82,14 @@ export const site = {
   logos: {
     label: "Companies I have worked with",
     items: [
-      { name: "Godrej", src: "/logos/godrej.svg", height: 26 },
+      { name: "The Smart Circle", src: "/logos/smartcircle.png", height: 46 },
       { name: "Avendus", src: "/logos/avendus.svg", height: 18 },
       { name: "Zebra Technologies", src: "/logos/zebra.svg", height: 26 },
       { name: "Covasant", src: "/logos/covasant.svg", height: 18 },
       { name: "IBM", src: "/logos/ibm.svg", height: 22 },
       { name: "BCG", src: "/logos/bcg.svg", height: 19 },
       { name: "MYK Laticrete", src: "/logos/myk.svg", height: 14 },
+      { name: "Motilal Oswal", src: "/logos/motilal-oswal.png", height: 38 },
     ],
   },
   // Portfolio-level headline metrics (Correction C04).

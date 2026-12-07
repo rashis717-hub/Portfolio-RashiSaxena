@@ -2,10 +2,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { site } from "@/content/site";
 
-/** Width over height, read from the logo's viewBox at build time. */
+/** Width over height, read at build time from the logo's viewBox (SVG) or header (PNG). */
 function aspect(src: string): number {
-  const svg = fs.readFileSync(path.join(process.cwd(), "public", src), "utf8");
-  const box = svg.match(/viewBox="([^"]+)"/)?.[1].trim().split(/[\s,]+/).map(Number);
+  const file = fs.readFileSync(path.join(process.cwd(), "public", src));
+  if (src.endsWith(".png")) return file.readUInt32BE(16) / file.readUInt32BE(20);
+  const box = file.toString("utf8").match(/viewBox="([^"]+)"/)?.[1].trim().split(/[\s,]+/).map(Number);
   return box && box[3] ? box[2] / box[3] : 1;
 }
 
