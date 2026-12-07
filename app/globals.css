@@ -529,3 +529,8 @@ html.has-cursor-dot select {
   }
 }
 
+
+.phone-screen {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
