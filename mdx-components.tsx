@@ -7,7 +7,7 @@ import {
   StateLifecycle,
 } from "@/components/case-study/a2ui/pending";
 import { MotionVideo } from "@/components/case-study/motion-video";
-import { PhoneFrame } from "@/components/case-study/phone-frame";
+import { PhoneFrame, TabletFrame } from "@/components/case-study/phone-frame";
 import { HeroVideo } from "@/components/case-study/hero-video";
 import {
   InfraBotArchitecture,
@@ -38,6 +38,7 @@ const components: MDXComponents = {
   Takeaways,
   Figure,
   PhoneFrame,
+  TabletFrame,
   Metrics,
   Metric,
   MetricStrip,

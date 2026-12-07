@@ -6,8 +6,8 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   return (
     <NextThemesProvider
       attribute="class"
-      defaultTheme="system"
-      enableSystem
+      defaultTheme="light"
+      enableSystem={false}
       // The inline script only needs to run during the initial HTML parse.
       // Marking it inert on the client avoids React's dev warning about <script> tags.
       scriptProps={{
